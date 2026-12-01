@@ -2167,7 +2167,7 @@ export async function runCycle(
               ...evidenceRepairMarketSlugs,
             ].map(
               (marketSlug) =>
-                `For ${marketSlug}, correct source claims using the exact available passages in evidenceIssues[].repairContext or reselect the cached page. A claim mismatch is not a fetch failure. Keep your inferred probability and calculations in the thesis, separate from source facts. If the factual support remains unavailable, remove the target and submit INSUFFICIENT_CURRENT_EVIDENCE with null probability fields, empty evidence, and no evidence bundle IDs.`,
+                `For ${marketSlug}, correct source claims using the exact available passages in evidenceIssues[].repairContext or reselect the cached page. A claim mismatch is not a fetch failure. Keep your inferred probability and calculations in the thesis, separate from source facts. If the factual support remains unavailable, remove the target and submit INSUFFICIENT_CURRENT_EVIDENCE with empty evidence and no evidence bundle IDs; its probability fields may be null or keep your estimate for the record.`,
             );
             const guardFeedback =
               guardInstructions.length > 0
